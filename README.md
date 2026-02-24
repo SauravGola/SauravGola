@@ -4,13 +4,13 @@
 # 👋 Hi, I'm Saurav Gola
 
 ### 📱 Mobile-First Software Developer
-I specialize in building high-performance scripts and applications using **Python** and **Termux** directly on my **Samsung S24 Ultra**. I believe that the best code isn't written on the most expensive desk, but with the most creative mind.
+I specialize in building high-performance scripts and applications using **Python** and **Termux** directly on my **Samsung S24 Ultra** & **Mac Mini**. I believe that the best code isn't written on the most expensive desk, but with the most creative mind.
 
 ---
 
 ## 🛠 My Mobile Lab
-- **OS:** Android (Termux / Linux)
-- **Hardware:** Samsung Galaxy S24 Ultra (Snapdragon 8 Gen 3)
+- **OS:** Android (Termux / Linux) / MacOS Tahoe
+- **Hardware:** Samsung Galaxy S24 Ultra (Snapdragon 8 Gen 3) / Mac Mini M4
 - **Editor:** Neovim / Nano / VS Code (via code-server)
 - **Languages:** Python, Bash, JavaScript
 
